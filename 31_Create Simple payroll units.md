@@ -1,7 +1,5 @@
 # How to Create Simple Payroll Units in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/payroll/create-employees-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/create-compound-payroll-units-in-tally/)
-
 ## Create Simple payroll units in Tally
 
 Payroll units in Tally is an unit of  measurement that are used to calculate pay heads. Payroll units can be divided into two types, i.e.

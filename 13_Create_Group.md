@@ -1,7 +1,5 @@
 # How to Create Group in Tally and How to Alter & Display
 
-[❮ Previous](https://www.tutorialkart.com/tally/groups-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/how-to-create-single-ledger-in-tally/)
-
 In this Tally Tutorial, we shall learn how to create group in [Tally ERP 9](https://www.tutorialkart.com/tally/what-is-tally/) and how to alter and display created groups.
 
 If you are creating [groups in Tally](https://www.tutorialkart.com/tally/groups-in-tally/) for the first time, it is recommended to enable

@@ -1,7 +1,5 @@
 # How to Create Stock Items In Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/create-units-of-measure-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/how-to-activate-gst-in-tally/)
-
 ## Stock Items in Tally
 
 In [Tally](https://www.tutorialkart.com/tally/what-is-tally/), stock items are referred to goods or services that a company manufactures or trade.

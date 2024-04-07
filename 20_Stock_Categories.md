@@ -1,7 +1,5 @@
 # How to Create Stock Category in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/create-multiple-stock-groups-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/create-godowns-in-tally/)
-
 ## How to Create Stock Category in Tally
 
 Stock category in tally can be created by using two methods, i.e

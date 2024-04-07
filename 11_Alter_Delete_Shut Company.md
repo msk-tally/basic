@@ -1,7 +1,5 @@
 # How to Alter/ Delete / Shut Company in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-create-company-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/groups-in-tally/)
-
 In this Tally ERP 9 tutorials, you will learn how to alter company, delate company and shut company in Tally software.
 
 ## How to Alter Company in Tally

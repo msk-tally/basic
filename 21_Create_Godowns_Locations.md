@@ -1,7 +1,5 @@
 # How to Create Godowns in Tally | Location in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/create-stock-category-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/create-units-of-measure-in-tally/)
-
 ## How to Create Godowns / Location in Tally
 
 Godowns is a location where stock items are stored safely. In Tally, the reports of stock items can be prepared as per Godowns.

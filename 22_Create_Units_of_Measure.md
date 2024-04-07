@@ -1,7 +1,5 @@
 # How to Create Units of Measure in Tally (Stock Units)
 
-[❮ Previous](https://www.tutorialkart.com/tally/create-godowns-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/create-stock-items-in-tally/)
-
 ## How to create stock units in Tally ERP 9
 
 In [Tally](https://www.tutorialkart.com/tally/what-is-tally/), you can create units and compound units (for e.g. No’s, pcs, box, etc) to measure stocks. Compound unit is referred to combination to two units of measure. For example, a box of 25 pieces is a compound unit of measure.

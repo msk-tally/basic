@@ -1,7 +1,5 @@
 # Create Employees in Tally | Create Employee Master Data in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/payroll/create-employee-groups-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/create-simple-payroll-units-in-tally/)
-
 ## How to create employees in Tally Payroll
 
 After successfully creation of employee groups in Tally, you can create individual employees master data with group or without grouping under the employee group.

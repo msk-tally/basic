@@ -1,7 +1,5 @@
 # Payroll Configuration in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-activate-gst-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/how-to-enable-payroll-in-tally/)
-
 ## Payroll configuration in Tally
 
 In this [tally payroll tutorial](https://www.tutorialkart.com/tally/payroll/), you will learn how to enable payroll configuration in Tally.ERP 9 step by step.

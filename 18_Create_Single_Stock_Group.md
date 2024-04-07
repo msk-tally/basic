@@ -1,7 +1,5 @@
 # How to Create Single Stock Group in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/stock-groups-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/create-multiple-stock-groups-in-tally/)
-
 ## Create single stock group in Tally
 
 [Stock groups](https://www.tutorialkart.com/tally/stock-groups-in-tally/) in Tally are used to classifies the products according their common behavior. To create single stock group in [Tally ERP 9](https://www.tutorialkart.com/tally/what-is-tally/) use the following navigation paths: Gateway of Tally > Inventory Info > Stock Groups > Single Stock Group > Create.

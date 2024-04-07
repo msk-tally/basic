@@ -1,7 +1,5 @@
 # How to Create Multiple Stock Groups in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/create-single-stock-group-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/create-stock-category-in-tally/)
-
 ## Create multiple stock groups in Tally
 
 After [creation of single stock group](https://www.tutorialkart.com/tally/create-single-stock-group-in-tally/), the next step is creation multiple stock groups in SAP. To create multiple stock groups in Tally, follow the navigation Gateway of Tally > Inventory Info > [Stock groups](https://www.tutorialkart.com/tally/stock-groups-in-tally/) > Multiple stock groups > Create.

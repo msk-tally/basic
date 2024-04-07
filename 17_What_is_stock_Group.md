@@ -1,7 +1,5 @@
 # Stock Groups in Tally – What is stock Group in Tally ERP 9
 
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-create-cost-centre-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/create-single-stock-group-in-tally/)
-
 ## Stock Groups in Tally
 
 Stock groups in Inventory are similar to groups in accounting master. Stock groups in tally helps in classification to stock items according to their behavior. The grouping of stocks in tally enables to identify and report in statements as per stock wise. Similar stocks can be are grouped under stock groups according their characteristics, brand, product type, etc.

@@ -1,7 +1,5 @@
 # How to Create Company in Tally – Setting up of Company in Tally ERP 9
 
-[❮ Previous](https://www.tutorialkart.com/tally/statutory-taxation-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/how-to-alter-delete-shut-company-in-tally/)
-
 In this Tally ERP 9 tutorial, you will learn how to create company in Tally step by step simple methods. The first step to get started in information about company, books and currency details.
 
 ## How to create company in Tally ERP 9

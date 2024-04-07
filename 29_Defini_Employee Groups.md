@@ -1,7 +1,5 @@
 # How to Create Employee Groups in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/payroll/define-employee-category-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/create-employees-in-tally/)
-
 ## Create Employee Groups in Tally
 
 In this tutorial, you how to create, modify & display employee groups in Tally. An Employee group in tally can be created by using single creation method and multiple creation method.

@@ -1,6 +1,3 @@
-# Groups in Tally
-
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-alter-delete-shut-company-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/how-to-create-group-in-tally/)
 
 ## What are groups in Tally
 

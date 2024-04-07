@@ -1,7 +1,5 @@
 # How to Activate GST in Tally | Enable GST in Tally.ERP 9
 
-[❮ Previous](https://www.tutorialkart.com/tally/create-stock-items-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/payroll-configuration-in-tally/)
-
 ## How to activate GST in Tally ERP 9
 
 To use GST (Goods and Services Tax) features in [Tally](https://www.tutorialkart.com/tally/what-is-tally/), it is mandatory to enable or activate GST in Tally. After activation of GST feature in Tally.ERP 9, all the GST related features are available for all general ledgers, stock items and transactions in Tally.

@@ -1,7 +1,5 @@
 # How to Create Compound Payroll Units in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/payroll/create-simple-payroll-units-in-tally/) Next ❯
-
 ## How to Create Compound Payroll Units in Tally
 
 **Compound payroll units in Tally** refers as the combination of two simple payroll units, such as Hour of 60 minutes, Month of 30 Days, etc.

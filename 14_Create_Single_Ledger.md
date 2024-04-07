@@ -1,7 +1,5 @@
 # How to Create Single Ledger in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-create-group-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/how-to-create-ledgers-in-tally/)
-
 ## Create Single Ledger in Tally.ERP 9
 
 In this Tally tutorial, we shall learn how to create single ledger in [Tally](https://www.tutorialkart.com/tally/what-is-tally/) step by step.

@@ -1,7 +1,5 @@
 # Enable Payroll Statutory Features in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/payroll/how-to-enable-payroll-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/define-employee-category-in-tally/)
-
 ## How to enable payroll statutory features in Tally
 
 In this [Tally payroll tutorials](https://www.tutorialkart.com/tally/payroll/), you will learn how to enable payroll statutory features in Tally. After [enable payroll in Tally](https://www.tutorialkart.com/tally/payroll/how-to-enable-payroll-in-tally/), the options of enable payroll statutory & set/alter payroll statutory details will be enabled in statutory & taxation’s.

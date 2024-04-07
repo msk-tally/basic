@@ -1,7 +1,5 @@
 # Define Employee Category in Tally
 
-[❮ Previous](https://www.tutorialkart.com/tally/payroll/enable-payroll-statutory-features-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/payroll/create-employee-groups-in-tally/)
-
 ## How to define employee category in Tally
 
 An Employee category in Tally classify the employees of a company based on the projects or its locations.

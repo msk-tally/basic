@@ -1,6 +1,5 @@
 # How to Create Ledgers in Tally (Multiple Ledgers)
 
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-create-single-ledger-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/how-to-create-cost-centre-in-tally/)
 
 ## Create ledgers in Tally
 

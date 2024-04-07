@@ -1,7 +1,5 @@
 # How to Create, Display & Alter Cost Centre in Tally (Single Cost Centre)
 
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-create-ledgers-in-tally/) [Next ❯](https://www.tutorialkart.com/tally/stock-groups-in-tally/)
-
 ## Cost centre in Tally
 
 In this Tally Tutorial, we shall learn how to create, display and alter cost centre in [Tally ERP 9](https://www.tutorialkart.com/tally/what-is-tally/) step by step.
