@@ -1,5 +1,7 @@
 # How to Create Company in Tally
 
+>**Note**: Use the `Enter` key or `Tab` key or `Arrow` key or `Mouse` to navigation between the fields in Tally.
+
 In this Tally ERP 9 tutorial, you will learn how to create company in Tally step by step simple methods. The first step to get started in information about company, books and currency details.
 
 ## Create Company
@@ -15,8 +17,10 @@ The company creation window displays on the screen as show below image
 
 ![First Time Company Creation Windows](First-Time-Company-Creation-Windows.png)
 
->**Note**: Use the enter key or `Tab` key or `Arrow` key or `Mouse` to navigation between the fields in Tally.
+## For Create Company `First time` then check `Directory` path:
 
-For Create Company use these steps 👇:
+![alt text](image-8.png)
 
-**Step 1**
+Change `Directory` path click [here](04_Change_Directory_Path.md)
+
+# [<<< Back](/04_Change_Directory_Path.md) :: [Next >>>](/06_Enable_GST_in_Tally.md)
