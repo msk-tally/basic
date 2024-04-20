@@ -11,16 +11,16 @@ Create Company in Tally follow these steps:
 - **Company Info ( alt + f3 )**
 - **Create company ( C )**
 
-![Select: Create company](Select-Create-company.png)
+![Select: Create company](../Select-Create-company.png)
 
 The company creation window displays on the screen as show below image
 
-![First Time Company Creation Windows](First-Time-Company-Creation-Windows.png)
+![First Time Company Creation Windows](../First-Time-Company-Creation-Windows.png)
 
 ## For Create Company `First time` then check `Directory` path:
 
-![alt text](image-8.png)
+![alt text](../image-8.png)
 
-Change `Directory` path click [here](04_Change_Directory_Path.md)
+Change `Directory` path click [here](/01_Intro_&_SetUp/02_Change_Directory_Path.md)
 
-# [<<< Back](/04_Change_Directory_Path.md) :: [Next >>>](/06_Enable_GST_in_Tally.md)
+# [<<< Back](/01_Intro_&_SetUp/02_Change_Directory_Path.md) :: [Next >>>](../03_GST/02_Enable_GST_in_Tally.md)
