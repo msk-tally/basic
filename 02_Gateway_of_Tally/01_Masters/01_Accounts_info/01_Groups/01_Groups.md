@@ -1,0 +1,23 @@
+**Groups** in Tally.ERP 9 under Accounts Info categorize ledger accounts for systematic organization and reporting. They help in classifying similar accounts such as assets, liabilities, income, and expenses. Here's a list of common groups in Tally:
+
+- Capital Account
+- Current Assets
+- Fixed Assets
+- Current Liabilities
+- Bank Accounts
+- Sales Accounts
+- Purchase Accounts
+- Indirect Expenses
+- Direct Expenses
+- Indirect Incomes
+- Direct Incomes
+- Loans (Liabilities)
+- Duties & Taxes
+- Stock-in-Hand
+- Suspense A/c
+- Sundry Debtors
+- Sundry Creditors
+- Duties & Taxes
+- Income (Direct & Indirect)
+- Expenses (Direct & Indirect)
+- Branch/Divisions
