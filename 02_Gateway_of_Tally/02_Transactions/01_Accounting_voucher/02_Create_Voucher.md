@@ -6,7 +6,7 @@ Step 1. Go to `Gateway of Tally` & Select `Accounting Vouchers` in `Transactions
 ### By Default Open `Payment` Voucher
 ![alt text](image-5.png)
 
-### Change Voucher useing [shortcuts](/04_Vouchers/01_Types_of_Voutchers.md)
+### Change Voucher useing [shortcuts](01_Types_of_Voutchers.md)
 
 ### Like What if I want to open a puchase voucher then press (<kbd>F9</kbd>)
 ![alt text](image-3.png)
