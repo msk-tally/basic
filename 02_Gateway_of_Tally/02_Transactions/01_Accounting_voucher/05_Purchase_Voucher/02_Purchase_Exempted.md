@@ -4,14 +4,16 @@
 
 ### `Example 1`
 
+Create 20 Examples using Sundry Creditors list Like This:
+
 | Invoice Date | Invoice Number | Party Name          | Address                          | GSTIN Number  |
 |--------------|----------------|---------------------|----------------------------------|---------------|
-| 01/04/2024   | 1001           | Jay Shree Ram Beej Bhandar | Mainpuri Chorah, Shikohabad, UP | 08ABCDE1234R1Z1 |
+| 01/04/2024   | 1001           | Desai Digital Solutions |  145, Near Civil Lines Crossing, Allahabad (Uttar Pradesh) | 89UVWX1234Z5A6B  |
 
 | Item Name           | HSN Code | Tax | Qty    | Rate | Amount |
 |---------------------|----------|-----|--------|------|--------|
-| Jeera Seed 515 1kg  | 12034    | 00% | 8 KG   | 240  | 1920   |
-| Jeera Seed 515 1Ltr | 12033    | 00% | 33 Ltr | 140  | 4620   |
+| AproDot Keyboard  | 12034    | 00% | 8 KG   | 240  | 1920   |
+| Samsung A12 4gb/64gb | 12033    | 00% | 33 Ltr | 140  | 4620   |
 
 
 ### `Example 2`
