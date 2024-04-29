@@ -12,8 +12,8 @@ Create 20 Examples using Sundry Creditors list Like This:
 
 | Item Name           | HSN Code | Tax | Qty    | Rate | Amount |
 |---------------------|----------|-----|--------|------|--------|
-| AproDot Keyboard  | 12034    | 00% | 8 KG   | 240  | 1920   |
-| Samsung A12 4gb/64gb | 12033    | 00% | 33 Ltr | 140  | 4620   |
+| AproDot Keyboard  | 12034    | 00% | 8 Nos   | 240  | 1920   |
+| Samsung A12 4gb/64gb | 12033    | 00% | 33 Nos | 140  | 4620   |
 
 
 ### `Example 2`

@@ -1,4 +1,4 @@
-# 40 Examples of `Stock Items`:
+# 40 Examples of `Stock Items` with Tax:
 
 
 | Name                                    | Under              | Alias                 | Units | GST Applicability | HSN Code | Taxability     | Tax % |
@@ -43,3 +43,30 @@
 | Sony WH-1000XM4 Wireless Headphones     | Electronics        | WH-1000XM4 Headphones | Nos   | Applicable         | 1270     | Taxable | 12    |
 | Bose Frames Tempo Audio Sunglasses      | Electronics        | Frames Tempo Sunglasses| Nos | Applicable         | 1271     | Taxable | 12    |
 | Sony PlayStation VR Headset             | Electronics        | PS VR Headset         | Nos   | Applicable         | 1272     | Taxable | 18    |
+
+
+
+### List of 20 Items Without Tax:
+
+| Item Name                             | HSN Code | Tax | Rate   |
+|---------------------------------------|----------|-----|--------|
+| Microsoft Windows 10 Pro OS           | 85238020 | 00% | 8000   |
+| McAfee Antivirus Plus 1 Year          | 85234990 | 00% | 3000   |
+| Lenovo Desktop Computer Core i5 8GB   | 84715000 | 00% | 30000  |
+| HP LaserJet Pro MFP M28w Printer      | 84433210 | 00% | 12000  |
+| Dell Wireless Keyboard and Mouse Combo| 84716060 | 00% | 2500   |
+| Seagate External Hard Drive 2TB       | 84717020 | 00% | 6000   |
+| Samsung SSD 1TB                       | 84717050 | 00% | 10000  |
+| QuickBooks Pro Accounting Software    | 49019900 | 00% | 15000  |
+| Adobe Illustrator CC 2024             | 49070090 | 00% | 18000  |
+| CorelDRAW Graphics Suite 2024         | 49070020 | 00% | 10000  |
+| Kaspersky Total Security 1 Year       | 85234990 | 00% | 5000   |
+| Norton Internet Security 1 Year       | 85234990 | 00% | 4000   |
+| Logitech HD Webcam C270               | 85258020 | 00% | 3000   |
+| ASUS Dual-Band Wi-Fi Router           | 85176290 | 00% | 4000   |
+| Brother Laser Printer HL-L2321D       | 84433210 | 00% | 15000  |
+| Kingston SSD 500GB                    | 84717050 | 00% | 8000   |
+| SanDisk Ultra microSDXC 128GB         | 85235190 | 00% | 1000   |
+| Samsung Galaxy Tab A7                 | 84713010 | 00% | 20000  |
+| Dell Wireless Mouse WM126             | 84716060 | 00% | 1500   |
+| Epson All-in-One Printer L4160        | 84433290 | 00% | 7000   |
