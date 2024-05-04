@@ -2,11 +2,17 @@
 
 ![alt text](image.png)
 
-![alt text](image-1.png)
+# Types of `Purchase ledgers` in tally
+| Ledger  | Tax  |  State
+| ------- | ------- | ------ |
+| [Purchase Exempt](./02_Purchase_Exempted.md)	 | With out tax	| self state
+| [Purchase Interstate Exempt](./03_InterState_purchase_exempted.md)	 | With out tax	| Other state
+| [Purchase GST](./05_Purchase_GST.md)	 | With tax	| self state
+| [Purchase IGST](./04_Purchase_IGST.md)	 | With tax	| Other state
 
 ![alt text](image-2.png)
 
-## Create Purchase Voucher using [create voucher](/04_Vouchers/02_Create_Voucher.md) topic in Voucher Chapter 
+## Create Purchase Voucher
 
 Purchase Voucher work in two modes.
 1. Voucher Mode 
@@ -25,14 +31,5 @@ If I want to switch mode press <kbd>Ctrl + V</kbd>
 
 If you want to switch Invoice press (<kbd>Alt + I</kbd>)
 ![alt text](image-8.png)
-
-# Types of `Purchase ledgers` in tally
-| Ledger  | Tax  |  State
-| ------- | ------- | ------ |
-| Purchase Exempt	 | With out tax	| self state
-| Purchase GST	 | With tax	| self state
-| Purchase Interstate Exempt	 | With out tax	| Other state
-| Purchase IGST	 | With tax	| Other state
-
 
 # [<<< Back](/04_Vouchers/02_Create_Voucher.md) :: [Next >>>](02_Purchase_Exempted.md)

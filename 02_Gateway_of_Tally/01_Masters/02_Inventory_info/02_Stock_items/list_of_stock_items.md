@@ -55,7 +55,7 @@
 | Lenovo Desktop Computer Core i5 8GB   | 84715000 | 00% | 30000  |
 | HP LaserJet Pro MFP M28w Printer      | 84433210 | 00% | 12000  |
 | Dell Wireless Keyboard and Mouse Combo| 84716060 | 00% | 2500   |
-| Seagate External Hard Drive 2TB       | 84717020 | 00% | 6000   |
+| Seagate External Hard Drive 2TB84717020       | 84717020 | 00% | 6000   |
 | Samsung SSD 1TB                       | 84717050 | 00% | 10000  |
 | QuickBooks Pro Accounting Software    | 49019900 | 00% | 15000  |
 | Adobe Illustrator CC 2024             | 49070090 | 00% | 18000  |
