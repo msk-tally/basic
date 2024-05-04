@@ -25,3 +25,5 @@
 |------------------|----------|-----|-------|------|
 | Lenovo Desktop Computer Core i5 8GB | 10010    | 00% | 5 Nos  | 30000  |
 | HP LaserJet Pro MFP M28w Printer         | 10020    | 00% | 10 Nos | 12000   |
+
+# <<< [Back](./01_Purchase.md)

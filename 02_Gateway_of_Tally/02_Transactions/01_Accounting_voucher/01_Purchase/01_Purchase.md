@@ -6,7 +6,7 @@
 | Ledger  | Tax  |  State
 | ------- | ------- | ------ |
 | [Purchase Exempt](./02_Purchase_Exempted.md)	 | With out tax	| self state
-| [Purchase Interstate Exempt](./03_InterState_purchase_exempted.md)	 | With out tax	| Other state
+| [Purchase Interstate Exempt](./03_Purchase_InterState_Exempted.md)	 | With out tax	| Other state
 | [Purchase GST](./05_Purchase_GST.md)	 | With tax	| self state
 | [Purchase IGST](./04_Purchase_IGST.md)	 | With tax	| Other state
 

@@ -4,8 +4,8 @@
 | Name                                | Under            | Address                | GST Details    |
 |-------------------------------------|------------------|------------------------|----------------|
 | Shah Electronics & IT Dr (up)      | Sundry Debtors | 422, Near Civil Lines Market, Varanasi (Uttar Pradesh)        | 12KLMNO9102P3Q4R5   |
-|Varma's Digital Den Dr (up)         | Sundry Debtors | 777, Near Raja Ki Mandi Railway Station, Agra (Uttar Pradesh) | 34STUV5678W9X1Y2Z   |
-|Pillai Computers Galore Dr (up)     |Sundry Debtors  | 235, Near Rajajipuram Market, Lucknow (Uttar Pradesh)         | 56BCDE7892F3G4H5I   |
+| Varma's Digital Den Dr (up)         | Sundry Debtors | 777, Near Raja Ki Mandi Railway Station, Agra (Uttar Pradesh) | 34STUV5678W9X1Y2Z   |
+| Pillai Computers Galore Dr (up)     |Sundry Debtors  | 235, Near Rajajipuram Market, Lucknow (Uttar Pradesh)         | 56BCDE7892F3G4H5I   |
 | Sinha Tech Emporium Dr (up)        | Sundry Debtors | 102, Near Vijay Nagar Colony, Ghaziabad (Uttar Pradesh)       | 78IJKL9102M3N4O5P   |
 | Nagpal IT Solutions Dr (up)        | Sundry Debtors | 490, Near Rani Laxmi Bai Park, Kanpur (Uttar Pradesh)         | 45PQRS6782T3U4V5W   |
 | Iyer Computers Haven Dr (up)       | Sundry Debtors | 589, Near Daliganj Bridge, Lucknow (Uttar Pradesh)            | 67WXYZ9102A3B4C5D   |

@@ -21,3 +21,5 @@
 |------------------|----------|-----|-------|------|
 | Apple MacBook Air 13" M1 8GB RAM 256GB SSD  | 1234    | 18% | 35 Nos  | 99850  |
 | Lenovo ThinkPad X1 Carbon i7 16GB RAM 512GB SSD         | 1235    | 18% | 30 Nos | 15000   | 
+
+# <<< [Back](./01_Purchase.md)
