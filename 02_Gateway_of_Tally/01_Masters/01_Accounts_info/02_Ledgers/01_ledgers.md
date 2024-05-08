@@ -1,4 +1,16 @@
+# What is Ledger & Group in Tally
+
 **Ledgers** in Tally.ERP 9 under Accounts Info represent individual accounts such as bank accounts, creditors, debtors, and expenses. They track financial transactions and maintain balances for accurate financial reporting. Here's a list of common ledgers in Tally:
+
+![alt text](/image-23.png)
+
+> Ex: Sold goods worth ₹ 5000 on credit to Amit on 23 April 2024. 
+So in this example Amit is `Sundry Debtors` 
+
+1.	Sundry Debtors = Who will borrow goods from us.
+2.	Sundry Creditors = We will borrow goods from someone. 
+
+> Note: Sundry Debtors & Sundry Creditors are `Ledgers`
 
 - Cash
 - Profit & Loss A/c
