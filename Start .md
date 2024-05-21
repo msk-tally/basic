@@ -1,8 +1,4 @@
-
-
 # How to Start Tally ERP 9 Software on Computer
-
-[❮ Previous](https://www.tutorialkart.com/tally/how-to-download-and-install-tally/) [Next ❯](https://www.tutorialkart.com/tally/tally-screen-components/)
 
 In this Tally Tutorial, you will learn how start Tally ERP 9 software on computer and quite or close tally after completion of work on tally software.
 

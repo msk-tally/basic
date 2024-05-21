@@ -1,4 +1,4 @@
-# Here are 20 examples of `Stock Groups` in table format:
+# Here are 20 examples of `Stock Groups`:
 
 | Name                     | Under    | Alias      | Units | GST Applicability |
 |--------------------------|----------|------------|-------|--------------------|
