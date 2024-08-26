@@ -2,9 +2,6 @@
 
 1. **KG (Kilogram)**: Used for groceries like rice or sugar.
 2. **LTR (Litre)**: Used for liquids like oil or water.
-3. **PCS (Pieces)**: Used for items like pens or chairs.
-4. **BOX (Box)**: Used for packaged goods like electronics.
-5. **HRS (Hours)**: Used for services like consultation or repair.
 
 
 To create units of measure (UOM) in Tally.ERP 9, follow these steps:

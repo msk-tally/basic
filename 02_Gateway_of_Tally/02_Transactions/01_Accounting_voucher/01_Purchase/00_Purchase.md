@@ -3,12 +3,12 @@
 ![alt text](image.png)
 
 # Types of `Purchase ledgers` in tally
-| Ledger  | Tax  |  State
-| ------- | ------- | ------ |
-| [Purchase Exempt](./02_Purchase_Exempted.md)	 | With out tax	| self state
-| [Purchase Interstate Exempt](./03_Purchase_InterState_Exempted.md)	 | With out tax	| Other state
-| [Purchase GST](./05_Purchase_GST.md)	 | With tax	| self state
-| [Purchase IGST](./04_Purchase_IGST.md)	 | With tax	| Other state
+| Ledger  | Tax  |  State | Under |
+| ------- | ------- | ------ | ----- |
+| [Purchase Exempt](./01_Purchase_Exempted/01_entry.md)	 | No	| Self | Purchase Accounts |
+| [Purchase Interstate Exempt](./02_Purchase_InterState_Exempted/01_entry.md)	 | No	| Other | Purchase Accounts |
+| [Purchase GST](./04_Purchase_GST/01_entry.md)	 | **Yes**	| Self | Purchase Accounts |
+| [Purchase IGST](./03_Purchase_IGST/01_entry.md)	 | **Yes**	| Other | Purchase Accounts |
 
 ![alt text](image-2.png)
 

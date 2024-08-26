@@ -2,7 +2,6 @@
 
 | Unit Name        | Symbol | Formal Name                |
 |------------------|--------|----------------------------|
-| Nos              | Nos    | Number                     |
 | Kg               | Kg     | Kilogram                   |
 | Gm               | Gm     | Gram                       |
 | Mtr              | Mtr    | Meter                      |
@@ -12,6 +11,7 @@
 | ML               | ML     | Millilitre                 |
 | Units            | U      | Units                      |
 | Pcs              | Pcs    | Pieces                     |
+| Nos              | Nos    | Number                     |
 | Boxes            | Box    | Boxes                      |
 | Dozen            | Dz     | Dozen                      |
 | Thousand         | Kgs    | Thousand Kilograms         |
