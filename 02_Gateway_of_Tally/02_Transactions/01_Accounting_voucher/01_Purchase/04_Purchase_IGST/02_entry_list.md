@@ -127,8 +127,8 @@ Here are 10 examples of invoices with taxable items for other states in India.
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
-| Sony PlayStation 5             | 950450   | 18% | 10 Nos| 50000 |
-| Apple AirPods Pro              | 851830   | 18% | 20 Nos| 24000 |
+| Lenovo ThinkCentre Desktop     | 847141   | 00% | 6 Nos | 62000 |
+| Logitech Webcam                | 852580   | 00% | 20 Nos | 4500  |
 
 ---
 

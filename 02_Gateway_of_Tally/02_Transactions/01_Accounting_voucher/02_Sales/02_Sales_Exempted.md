@@ -5,11 +5,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 45
+### Example: 01
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10045          | 15/05/2024   | Verma Traders Cr (UP)          | 23, Hazratganj, Lucknow (Uttar Pradesh) | 09ABCDE1234Z5A6B  |
+| 10045          | 15/05/2024   | Verma Traders Dr (UP)          | 23, Hazratganj, Lucknow (Uttar Pradesh) | 09ABCDE1234Z5A6B  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -18,11 +18,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 46
+### Example: 02
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10046          | 16/05/2024   | Sharma Electronics Cr (UP)     | 56, Mall Road, Kanpur (Uttar Pradesh) | 09ABCDE2345Z6B7C  |
+| 10046          | 16/05/2024   | Sharma Electronics Dr (UP)     | 56, Mall Road, Kanpur (Uttar Pradesh) | 09ABCDE2345Z6B7C  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -31,11 +31,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 47
+### Example: 03
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10047          | 17/05/2024   | Gupta Digital Cr (UP)          | 78, Civil Lines, Allahabad (Uttar Pradesh) | 09ABCDE3456Z7C8D  |
+| 10047          | 17/05/2024   | Gupta Digital Dr (UP)          | 78, Civil Lines, Allahabad (Uttar Pradesh) | 09ABCDE3456Z7C8D  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -44,11 +44,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 48
+### Example: 04
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10048          | 18/05/2024   | Agarwal Systems Cr (UP)        | 34, MG Road, Varanasi (Uttar Pradesh) | 09ABCDE4567Z8D9E  |
+| 10048          | 18/05/2024   | Agarwal Systems Dr (UP)        | 34, MG Road, Varanasi (Uttar Pradesh) | 09ABCDE4567Z8D9E  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -57,11 +57,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 49
+### Example: 05
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10049          | 19/05/2024   | Singh Infotech Cr (UP)         | 12, Gomti Nagar, Lucknow (Uttar Pradesh) | 09ABCDE5678Z9E0F  |
+| 10049          | 19/05/2024   | Singh Infotech Dr (UP)         | 12, Gomti Nagar, Lucknow (Uttar Pradesh) | 09ABCDE5678Z9E0F  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -70,11 +70,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 50
+### Example: 06
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10050          | 20/05/2024   | Chandra Electronics Cr (UP)    | 89, Rajendra Nagar, Ghaziabad (Uttar Pradesh) | 09ABCDE6789Z0F1G  |
+| 10050          | 20/05/2024   | Chandra Electronics Dr (UP)    | 89, Rajendra Nagar, Ghaziabad (Uttar Pradesh) | 09ABCDE6789Z0F1G  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -83,11 +83,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 51
+### Example: 07
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10051          | 21/05/2024   | Verma Tech World Cr (UP)       | 45, MG Road, Agra (Uttar Pradesh)     | 09ABCDE7891Z2G3H  |
+| 10051          | 21/05/2024   | Verma Tech World Dr (UP)       | 45, MG Road, Agra (Uttar Pradesh)     | 09ABCDE7891Z2G3H  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -96,11 +96,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 52
+### Example: 08
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10052          | 22/05/2024   | Khanna Electronics Cr (UP)     | 67, Civil Lines, Meerut (Uttar Pradesh) | 09ABCDE8912Z3H4I  |
+| 10052          | 22/05/2024   | Khanna Electronics Dr (UP)     | 67, Civil Lines, Meerut (Uttar Pradesh) | 09ABCDE8912Z3H4I  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -109,11 +109,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 53
+### Example: 09
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10053          | 23/05/2024   | Tiwari Enterprises Cr (UP)     | 23, Kalyanpur, Kanpur (Uttar Pradesh) | 09ABCDE1234Z4I5J  |
+| 10053          | 23/05/2024   | Tiwari Enterprises Dr (UP)     | 23, Kalyanpur, Kanpur (Uttar Pradesh) | 09ABCDE1234Z4I5J  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -122,11 +122,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 54
+### Example: 10
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10054          | 24/05/2024   | Rathi Digital Cr (UP)          | 78, Alambagh, Lucknow (Uttar Pradesh) | 09ABCDE2345Z5J6K  |
+| 10054          | 24/05/2024   | Rathi Digital Dr (UP)          | 78, Alambagh, Lucknow (Uttar Pradesh) | 09ABCDE2345Z5J6K  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
@@ -135,11 +135,11 @@ Here are 10 new entries for sale vouchers without tax, based on the provided pur
 
 ---
 
-### Example: 55
+### Example: 11
 
 | Invoice Number | Invoice Date |  Party A/c Name               | Address                               | GSTIN Number  |
 |----------------|--------------|-------------------------------|---------------------------------------|---------------|
-| 10055          | 25/05/2024   | Saxena Systems Cr (UP)         | 12, Aligarh Road, Aligarh (Uttar Pradesh) | 09ABCDE3456Z6K7L  |
+| 10055          | 25/05/2024   | Saxena Systems Dr (UP)         | 12, Aligarh Road, Aligarh (Uttar Pradesh) | 09ABCDE3456Z6K7L  |
 
 | Item Name                     | HSN Code | Tax | Qty   | Rate  |
 |-------------------------------|----------|-----|-------|-------|
