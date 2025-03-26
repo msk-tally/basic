@@ -11,6 +11,8 @@
 | HP Laptop i5 8GB RAM 512GB SSD   | 1232    | 18% | 24 Nos   | 27000  |
 | Dell Inspiron 15 i7 16GB RAM 1TB SSD | 1233    | 18% | 25 Nos | 4500  |
 
+![alt text](entry.png)
+
 ### `Example 2`
 
 | Invoice Date | Invoice Number | Party Name          | Address                      | GSTIN Number  |

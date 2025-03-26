@@ -12,6 +12,8 @@
 | Microsoft Windows 10 Pro OS  | 12034    | 00% | 30 Nos   | 8000  |
 | McAfee Antivirus Plus 1 Year | 12033    | 00% | 40 Nos | 3000  |
 
+![alt text](entry.png)
+
 
 ### `Example 2`
 

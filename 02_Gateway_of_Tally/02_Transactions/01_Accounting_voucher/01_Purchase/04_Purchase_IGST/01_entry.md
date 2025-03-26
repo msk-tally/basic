@@ -1,6 +1,5 @@
 # Create a `Purchase` Entry of `IGST` Items
 
-![alt text](image.png)
 
 ### `Example 1`
 
@@ -12,6 +11,9 @@
 |---------------------|----------|-----|--------|------|
 | HP Laptop i5 8GB RAM 512GB SSD   | 1232    | 18% | 4 Nos   | 27000  |
 | Dell Inspiron 15 i7 16GB RAM 1TB SSD | 1233    | 18% | 15 Nos | 4500  |
+
+
+![alt text](entry.png)
 
 ### `Example 2`
 
