@@ -1,5 +1,7 @@
 # Create a `Purchase` Entry of `IGST` Items
 
+![alt text](image.png)
+
 ### `Example 1`
 
 | Invoice Date | Invoice Number | Party Name          | Address                          | GSTIN Number  |
