@@ -29,7 +29,7 @@ To install and set up Tally.ERP 9, follow these steps:
 
 ## `Download`
 
-### Go to [here]([https://www.tally.erp9.com/download-latest-version.html](https://tallysolutions.com/download/support-files/)) for download `tally.erp9` setup
+### Go to [here](https://tallysolutions.com/download/support-files/) for download `tally.erp9` setup
 
 ### Click on `download for later` button
 ![alt text](../image-21.png)
